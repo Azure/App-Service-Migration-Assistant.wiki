@@ -7,6 +7,7 @@ Welcome to the App-Service-Migration-Assistant wiki!
 * Migrating Java applications from Apache Tomcat servers -> see [TOMCAT Java Information](https://github.com/Azure/App-Service-Migration-Assistant/wiki/TOMCAT-Java-Information)
 
 # Getting Started
+* Download the App Service Migration Assistant [here](https://appmigration.microsoft.com/api/download/windows/AppServiceMigrationAssistant.msi) or the [preview version](https://appmigration.microsoft.com/api/download/windows/AppServiceMigrationAssistant.msi)
 * [Introducing App Service Migration Assistant for ASP.NET applications](https://azure.microsoft.com/en-us/blog/introducing-the-app-service-migration-assistant-for-asp-net-applications/?utm_source=t.co&utm_medium=referral)
 * [Migrate Your .NET Web Our New Step-By-Step Assistant - PRE10](https://www.youtube.com/watch?v=KYwPVok3-qI)
 * [Start your .NET and PHP app assessments and migrations now](https://appmigration.microsoft.com)
