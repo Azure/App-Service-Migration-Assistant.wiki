@@ -1,5 +1,6 @@
 ### 1.0.1 (PS Scripts) 
-* SHA256 for AppServiceMigrationScripts.zip: 2FFC3882B4D1C202D3397E963EDBE6B19C3B830E2C4CB629934020ABA9759952
+* SHA256 for AppServiceMigrationScripts.zip: A269A2A50191D3765B737BBF8E4CC55F3805194BC64BE3D34B15B906D07E4F01
+> (pre-2024-01-22: 2FFC3882B4D1C202D3397E963EDBE6B19C3B830E2C4CB629934020ABA9759952)
 * PowerShell scripts for bulk assessment and migration of sites on an IIS server
 * Allows override to migrate sites with identified issues
 * Enables "offline" server scenario for assessing and packaging sites on a server that has limited outbound connectivity and then doing migration step from separate machine
