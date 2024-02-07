@@ -9,7 +9,7 @@ PowerShell scripts for assessing and migrating all .NET sites on a single IIS se
 * Readiness assessment and packaging may be done without outgoing network connectivity, settings generation and migration requires outbound connectivity and Azure PowerShell on the machine
 
 ## Setting up scripts 
-1. Verify the scripts package .zip you downloaded matches the SHA256 signature noted for the release (see [Release Notes](https://github.com/Azure/App-Service-Migration-Assistant/wiki/Release-Notes)). For example, this is the SHA256 for the PowerShell script GA release 1.0.0: A269A2A50191D3765B737BBF8E4CC55F3805194BC64BE3D34B15B906D07E4F01. You can check the signature using a PowerShell command like:
+1. Verify the scripts package .zip you downloaded matches the SHA256 signature noted for the release (see [Release Notes](https://github.com/Azure/App-Service-Migration-Assistant/wiki/Release-Notes)). For example, this is the SHA256 for the PowerShell script 1.0.2 release: 7F1698E54A736F5B421F99095DC4C2A772F1C0FDC2C2CD3A2BA2FEA7EB1C185C. You can check the signature using a PowerShell command like:
 
 `Get-FileHash -Path .\AppServiceMigrationScripts.zip -Algorithm SHA256`
 
