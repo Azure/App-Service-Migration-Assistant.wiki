@@ -1,3 +1,8 @@
+### 1.0.3 (PS Scripts)
+* SHA256 for AppServiceMigrationScripts.zip: [TODO(byildirim):TO_BE_UPDATED_WITH_ACTUAL_HASH]
+* Added guidance for using Managed Instance on Azure App Service for applications requiring Windows Services or complex dependencies
+* Improved migration settings documentation for targeting existing App Service Plans, including Managed Instance on Azure App Service
+
 ### 1.0.2 (PS Scripts)
 * SHA256 for AppServiceMigrationScripts.zip: 7F1698E54A736F5B421F99095DC4C2A772F1C0FDC2C2CD3A2BA2FEA7EB1C185C
 * Support for migrating to an existing App Service Plan
