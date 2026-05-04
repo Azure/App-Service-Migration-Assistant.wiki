@@ -12,6 +12,8 @@ The App Service Migration Assistant is an experimental and exploration tool for 
 
 If you are interested in an alternative to the App Service Migration Assistant, please consider using the migration [PowerShell Scripts](https://github.com/Azure/App-Service-Migration-Assistant/wiki/PowerShell-Scripts), which performs whole-server discovery and assessment including similar configuration-based checks. 
 
+***
+
 # Getting Started
 * Download the App Service Migration Assistant [here](https://appmigration.microsoft.com/api/download/windows/AppServiceMigrationAssistant.msi) or the [preview version](https://appmigration.microsoft.com/api/download/windows/AppServiceMigrationAssistant.msi)
 * [Introducing App Service Migration Assistant for ASP.NET applications](https://azure.microsoft.com/en-us/blog/introducing-the-app-service-migration-assistant-for-asp-net-applications/?utm_source=t.co&utm_medium=referral)
