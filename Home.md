@@ -2,9 +2,15 @@ Welcome to the App-Service-Migration-Assistant wiki!
 
 ## Looking for info about...
 
-* Using Migration Assistant on Linux -> see [Linux Notes](https://github.com/Azure/App-Service-Migration-Assistant/wiki/Linux-Notes)
 * The PowerShell scripts -> check out [PowerShell Scripts](https://github.com/Azure/App-Service-Migration-Assistant/wiki/PowerShell-Scripts)
+* Using Migration Assistant on Linux -> see [Linux Notes](https://github.com/Azure/App-Service-Migration-Assistant/wiki/Linux-Notes)
 * Migrating Java applications from Apache Tomcat servers -> see [TOMCAT Java Information](https://github.com/Azure/App-Service-Migration-Assistant/wiki/TOMCAT-Java-Information)
+
+# Deprecation Notice
+
+The App Service Migration Assistant is an experimental and exploration tool for use in non-production environments. The App Service Migration Assistant tool remains available as-is but is no longer under development, and no further releases will be made available for new features nor bug or security fixes. The tool will stop working on or before November 2026. 
+
+If you are interested in an alternative to the App Service Migration Assistant, please consider using the migration [PowerShell Scripts](https://github.com/Azure/App-Service-Migration-Assistant/wiki/PowerShell-Scripts), which performs whole-server discovery and assessment including similar configuration-based checks. 
 
 # Getting Started
 * Download the App Service Migration Assistant [here](https://appmigration.microsoft.com/api/download/windows/AppServiceMigrationAssistant.msi) or the [preview version](https://appmigration.microsoft.com/api/download/windows/AppServiceMigrationAssistant.msi)
@@ -38,4 +44,6 @@ Welcome to the App-Service-Migration-Assistant wiki!
     * Use of an application pool that uses a custom account
 
 ## Getting Help
-Migration assistant tooling is provided as-is, and the way to get help or report issues is by using the [Issues](https://github.com/Azure/App-Service-Migration-Assistant/issues) page.
+The App Service Migration Assistant tool is no longer under development, and no further releases will be made available for new features nor bug or security fixes. The tool will stop working on or before November 2026.
+
+Migration assistant tooling is provided as-is, you may search for workarounds or report issues by using the [Issues](https://github.com/Azure/App-Service-Migration-Assistant/issues) page.
