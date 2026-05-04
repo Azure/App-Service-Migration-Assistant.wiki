@@ -1,3 +1,13 @@
+# Deprecation Notice
+
+The App Service Migration Assistant is an experimental and exploration tool for use in non-production environments. The App Service Migration Assistant tool remains available as-is but is no longer under development, and no further releases will be made available for new features nor bug or security fixes. The tool will stop working on or before November 2026. 
+
+The migration [PowerShell Scripts](https://github.com/Azure/App-Service-Migration-Assistant/wiki/PowerShell-Scripts) for Windows remains an active project.
+
+
+***
+
+
 ### Install on Linux
 1. Download the azure-appService-migrationAssistant.tar.gz file to the machine
 2. Confirm the file SHA matches the latest release SHA noted on [Release Notes](https://github.com/Azure/App-Service-Migration-Assistant/wiki/Release-Notes) page using command like: 
