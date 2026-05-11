@@ -1,3 +1,8 @@
+### 1.0.4 (PS Scripts)
+* SHA256 for AppServiceMigrationScripts.zip: A6713FA6227E14D08579E927ED20B25C9F6E29EF9C5D6E544464102622857B66
+* Added parameter to generate for Managed Instance on Azure App Service, placeholder parameters are added to migration settings file for manual editting
+* Deploy a Managed Instance site using the settings generated
+
 ### 1.0.3 (PS Scripts)
 * SHA256 for AppServiceMigrationScripts.zip: 59A3F3617E7E02671AA8D7A6C6B3AB342A014E20D918F4CD809F3758F9872240
 * Added guidance for using Managed Instance on Azure App Service for applications requiring Windows Services or complex dependencies
