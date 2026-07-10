@@ -1,5 +1,5 @@
 ## Where to get the scripts?
-PowerShell scripts for assessing and migrating all .NET sites on a single IIS server in bulk are available here: [PowerShell scripts .zip download](https://appmigration.microsoft.com/api/download/psscripts/AppServiceMigrationScripts.zip)
+PowerShell scripts for assessing and migrating all .NET sites on a single IIS server in bulk are available here: [PowerShell scripts .zip download](https://aka.ms/AppServiceMigrationAssistantScripts)
 
 ## Minimum requirements
 * Requires Administrator permissions on the IIS server
